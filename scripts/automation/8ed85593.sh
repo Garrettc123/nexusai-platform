@@ -14,7 +14,7 @@ echo "║                                                          ║"
 echo "╚══════════════════════════════════════════════════════════╝"
 echo ""
 
-OPENAI_KEY="${1:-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}"
+OPENAI_KEY="${1:-${OPENAI_KEY:?OPENAI_KEY must be set}}"
 
 echo "📦 Installing system..."
 pkg update -y > /dev/null 2>&1
